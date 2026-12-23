@@ -36,6 +36,16 @@ My background spans C# and .NET backend development, enterprise application engi
 
 I focus on building secure, maintainable enterprise applications that solve business problems, with an emphasis on reliable integrations and automated testing.
 
+## Featured Engineering Project
+
+### AI-Powered Enterprise Service Operations Platform (ESOP)
+
+An independent, in-development Salesforce engineering project focused on enterprise service operations, regional access control, SLA automation, transactional reliability, and Lightning Web Components.
+
+The public engineering case study includes architecture diagrams, security design, technical decisions, historical validation results, and the implementation roadmap.
+
+[Explore the ESOP Engineering Case Study](https://github.com/Tech4lyfe/esop-salesforce-showcase)
+
 ## Professional Connection
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/theotrice-m-683160107)
